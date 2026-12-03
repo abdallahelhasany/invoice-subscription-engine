@@ -1,0 +1,13 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "tailwindcss -i resources/css/app.css -o public/css/app.css --minify",
+        "dev": "tailwindcss -i resources/css/app.css -o public/css/app.css --watch"
+    },
+    "devDependencies": {
+        "@fontsource-variable/inter": "^5.2.0",
+        "@tailwindcss/cli": "^4.0.0",
+        "tailwindcss": "^4.0.0"
+    }
+}
