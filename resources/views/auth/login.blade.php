@@ -17,8 +17,6 @@
         </div>
         <div style="margin-top:24px"><button class="btn" type="submit" style="width:100%">Sign in</button></div>
     </form>
-    @if (app()->environment('local'))
-        <p class="meta" style="margin-top:16px;text-align:center">Demo accounts: admin@billing.test or alice@billing.test, password &ldquo;password&rdquo;.</p>
-    @endif
+    <p class="meta" style="margin-top:16px;text-align:center">Demo accounts: admin@billing.test or alice@billing.test, password &ldquo;password&rdquo;.</p>
 </div>
 @endsection
