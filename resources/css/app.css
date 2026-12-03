@@ -2,15 +2,15 @@
 @source "../views";
 
 @theme {
-    --color-brand: #3368A0;
-    --color-brand-ink: #22456B;
-    --color-sky: #66A3BF;
-    --color-mist: #C8DFDB;
-    --color-cream: #F2EFE7;
+    --color-brand: #1F6A7A;
+    --color-brand-ink: #134551;
+    --color-sky: #4E93A3;
+    --color-mist: #E1EAEC;
+    --color-cream: #F4F6F7;
     --color-surface: #FFFFFF;
-    --color-ink: #1C2B38;
-    --color-muted: #5C6B78;
-    --color-line: #E3DDD0;
+    --color-ink: #1F2A2E;
+    --color-muted: #667378;
+    --color-line: #DDE3E5;
     --color-danger: #A8453C;
     --color-warn: #B07A2A;
     --color-ok: #4E7F63;
@@ -26,9 +26,9 @@
 }
 
 :root {
-    --brand: #3368A0; --brand-ink: #22456B; --sky: #66A3BF; --mist: #C8DFDB;
-    --cream: #F2EFE7; --surface: #fff; --text: #1C2B38; --muted: #5C6B78;
-    --line: #E3DDD0; --danger: #A8453C; --warn: #B07A2A; --ok: #4E7F63;
+    --brand: #1F6A7A; --brand-ink: #134551; --sky: #4E93A3; --mist: #E1EAEC;
+    --cream: #F4F6F7; --surface: #fff; --text: #1F2A2E; --muted: #667378;
+    --line: #DDE3E5; --danger: #A8453C; --warn: #B07A2A; --ok: #4E7F63;
 }
 
 body { background: var(--cream); color: var(--text); font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 15px; line-height: 1.55; }
@@ -73,7 +73,7 @@ dl.facts dd { margin: 0; font-variant-numeric: tabular-nums; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; background: var(--brand); color: #fff; border: 1px solid var(--brand); border-radius: 8px; padding: 9px 16px; font: inherit; font-weight: 500; font-size: 14px; cursor: pointer; }
 .btn:hover { background: var(--brand-ink); border-color: var(--brand-ink); color: #fff; text-decoration: none; }
 .btn-secondary { background: var(--surface); color: var(--brand); border-color: var(--brand); }
-.btn-secondary:hover { background: rgba(200, 223, 219, .35); color: var(--brand-ink); border-color: var(--brand-ink); }
+.btn-secondary:hover { background: var(--mist); color: var(--brand-ink); border-color: var(--brand-ink); }
 .btn-quiet { background: transparent; color: var(--muted); border-color: transparent; }
 .btn-quiet:hover { background: transparent; color: var(--danger); border-color: transparent; }
 .btn-danger { background: var(--surface); color: var(--danger); border-color: var(--danger); }
@@ -104,14 +104,17 @@ input:focus, select:focus { outline: none; border-color: var(--brand); box-shado
 .badge-sky { background: rgba(102, 163, 191, .2); color: var(--brand-ink); }
 
 table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
-table.data th { text-align: left; background: rgba(200, 223, 219, .35); color: var(--brand-ink); font-weight: 500; font-size: 13px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+table.data th { text-align: left; background: var(--mist); color: var(--brand-ink); font-weight: 500; font-size: 13px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
 table.data td { padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; font-variant-numeric: tabular-nums; }
-table.data tbody tr:hover { background: rgba(200, 223, 219, .2); }
+table.data tbody tr:hover { background: color-mix(in srgb, var(--mist) 60%, white); }
 table.data tr:last-child td { border-bottom: 0; }
+.plan-row { display: grid; grid-template-columns: 200px 1fr 140px; gap: 16px; align-items: center; margin-bottom: 12px; }
+@media (max-width: 720px) { .plan-row { grid-template-columns: 1fr auto; gap: 6px 12px; } .plan-row .bar { grid-column: 1 / -1; order: 3; } }
 .num { text-align: right; }
 .table-wrap { overflow-x: auto; margin: 0 -28px -28px; }
 .table-wrap.flush { margin: -28px; }
 .card.table-card { padding: 0; overflow: hidden; }
+@media (max-width: 720px) { .card.table-card { overflow-x: auto; } .card.table-card table.data { min-width: 560px; } }
 .card.table-card .card-head { padding: 20px 28px 4px; }
 
 .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
@@ -174,3 +177,6 @@ table.data tr:last-child td { border-bottom: 0; }
   .page-head, .pagehead { flex-direction: column; align-items: stretch; }
   .page-head form, .pagehead form { width: 100%; }
 }
+
+h1,h2,h3{font-family:'IBM Plex Serif',Inter,ui-sans-serif,system-ui,serif;letter-spacing:-0.005em}
+body{font-size:14.5px}

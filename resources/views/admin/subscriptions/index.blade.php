@@ -15,7 +15,7 @@
     <h2>MRR by plan</h2>
     @php($max = max(1, collect($mrr['by_plan'])->max('mrr_cents') ?? 1))
     @forelse ($mrr['by_plan'] as $row)
-        <div style="display:grid;grid-template-columns:200px 1fr 140px;gap:16px;align-items:center;margin-bottom:12px">
+        <div class="plan-row">
             <span>{{ $row["plan"] }} <span class="meta">{{ $row["interval"] }}ly &times; {{ $row["subscribers"] }}</span></span>
             <div class="bar"><span style="width:{{ round($row['mrr_cents'] / $max * 100) }}%"></span></div>
             <span class="num" style="text-align:right;font-variant-numeric:tabular-nums">@money($row['mrr_cents'])</span>
